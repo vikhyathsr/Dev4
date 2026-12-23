@@ -8,5 +8,4 @@ COPY . .
 CMD["python","run"]
 #assigning the port
 EXPOSE 5000
-#prg4
 #username change
